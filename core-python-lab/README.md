@@ -1,0 +1,1 @@
+In this python notebook we go over the basics in python logic. Startinmg from basic variable calculation to a basic if/else statement then a for loop. Each one shows a little bit of python syntax and the foundation how we will further utilize python for going through cleaning, editing and training data hopefully in the near future.
